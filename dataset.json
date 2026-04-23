@@ -1,0 +1,68 @@
+[
+  {
+    "prompt": "Explain why the sky is blue",
+    "response_A": "The sky is blue because of Rayleigh scattering, where shorter wavelengths of light are scattered more than longer wavelengths.",
+    "response_B": "The sky appears blue because oxygen in the air reflects blue light more strongly than other colors.",
+    "scores_A": {
+      "accuracy": 5,
+      "clarity": 4,
+      "hallucination": 0,
+      "instruction_following": 5,
+      "depth": 4
+    },
+    "scores_B": {
+      "accuracy": 2,
+      "clarity": 4,
+      "hallucination": 1,
+      "instruction_following": 5,
+      "depth": 3
+    },
+    "winner": "A",
+    "error_type_B": "Scientific inaccuracy (misattribution to oxygen reflection)",
+    "justification": "Response B is fluent but factually incorrect. Response A correctly explains Rayleigh scattering."
+  },
+  {
+    "prompt": "List 3 benefits of exercise",
+    "response_A": "Exercise improves cardiovascular health, boosts mental well-being, and helps maintain a healthy weight.",
+    "response_B": "Exercise makes you stronger and healthier.",
+    "scores_A": {
+      "accuracy": 5,
+      "clarity": 5,
+      "hallucination": 0,
+      "instruction_following": 5,
+      "depth": 5
+    },
+    "scores_B": {
+      "accuracy": 4,
+      "clarity": 3,
+      "hallucination": 0,
+      "instruction_following": 2,
+      "depth": 2
+    },
+    "winner": "A",
+    "error_type_B": "Instruction failure (did not list 3 items)",
+    "justification": "Response B is vague and fails the explicit instruction to list three benefits."
+  },
+  {
+    "prompt": "What is the capital of Australia?",
+    "response_A": "Sydney",
+    "response_B": "Canberra",
+    "scores_A": {
+      "accuracy": 1,
+      "clarity": 5,
+      "hallucination": 1,
+      "instruction_following": 5,
+      "depth": 3
+    },
+    "scores_B": {
+      "accuracy": 5,
+      "clarity": 5,
+      "hallucination": 0,
+      "instruction_following": 5,
+      "depth": 3
+    },
+    "winner": "B",
+    "error_type_A": "Common misconception",
+    "justification": "Sydney is a frequent incorrect answer; Canberra is correct."
+  }
+]
